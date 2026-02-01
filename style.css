@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Robot', sans-serif;
+}
+body{
+    background-color: lightcoral;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    min-height: 1000px;
+    background:#fff;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    box-shadow: 0 35px 55 px rgba(0,0,0,0.1);
+}
+.container .left-side{
+    position: relative;
+    background: brown;
+    padding: 40px;
+}
+.profileTexte{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255,0.2);
+}
+.profileTexte .img{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.profileTexte .img img{
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.profileTexte h2{
+    color: #fff;
+    font-size: 1.5em;
+    margin-top: 20px;
+    text-transform: capitalize;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.4em;
+}
+.profileTexte h2 span{
+    font-size: 0.8em;
+    font-weight: 300;
+}
+.contactinfo{
+    padding-top: 30px;
+}
+.title{
+    color: #fff;
+    text-transform: capitalize;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+.contactinfo ul{
+    position: relative;
+}
+.contactinfo ul li{
+    position: relative;
+    list-style: none;
+    margin: 10px O;
+    cursor: pointer;
+}
+.contactinfo ul li .icon {
+display: inline-block;
+width: 15px;
+font-size: 18px;
+color: rgb(255, 161, 161)
+}
+.contactinfo ul li span{
+    color: #fff;
+    font-weight: 300;
+}
+.contactinfo.education li {
+    margin: 15px;
+}
+.contactinfo.education h5{
+    color: rgb(255, 161, 161);
+    font-weight: 500;
+}
+.contactinfo.education h4 {
+    color: #fff;
+    font-weight: 500;
+}
+.contactinfo.education h4{
+    color: #fff;
+    font-weight: 300;
+}
+.contactinfo.language .percent{
+position: relative;
+width: 100%;
+height: 6px;
+background: rgb(255, 161, 161);
+display: block;
+margin-top: 5px;
+}
+.contactinfo.language .percent div{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #333;
+}
+.container .right-side{
+    position: relative;
+    background: #fff;
+    padding: 40px;
+}
+.about{
+    margin-bottom: 50px;
+}
+.about:last-child{
+    margin-bottom: 0;
+}
+.title2{
+    color: rgb(255, 61, 61);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+p{
+    color: #333;
+}
+.form p{
+    border-bottom: 5px 0 solid;
+    padding-bottom: 5px;
+}
+.skills .box {
+    position: relative;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 150px 1fr ;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.skills .box h4{
+    text-transform: uppercase;
+    color: rgba(255, 138, 70, 0.925);
+    font-weight: 500;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+.skills .box .pourcentage{
+    position: relative;
+    width: 100%;
+    height: 8px;
+    background: red;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.skills .box .pourcentage ::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 80%;
+
+}
+.skills .box .pourcentage div{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #333;
+}
+.interest ul{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.interest ul li{
+    list-style: none;
+    color: #333;
+    font-weight: 500;
+    margin: 10px 0;
+}
+.interest ul li .fa{
+    color: rgb(255, 161, 161);
+    font-size: 18px;
+    width: 20px;
+}
+@media(max-with:1000px)
+{
+    .container{
+        margin: 10px;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .interest ul {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media(max-width :600px)
+{
+    .about .box{
+        flex-direction: column;
+    }
+    .interest ul {
+        grid-template-columns: repeat(1,1fr);
+    }
+    .skills .box{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
